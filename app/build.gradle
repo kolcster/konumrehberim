@@ -1,3 +1,4 @@
+/*! Novus Caria · https://novuscaria.com */
 apply plugin: 'com.android.application'
 
 android {

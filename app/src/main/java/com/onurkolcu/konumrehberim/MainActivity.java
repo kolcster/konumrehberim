@@ -1,3 +1,4 @@
+/*! Novus Caria · https://novuscaria.com */
 package com.onurkolcu.konumrehberim;
 
 import androidx.annotation.NonNull;

@@ -1,2 +1,3 @@
+/*! Novus Caria · https://novuscaria.com */
 include ':app'
 rootProject.name = "Konum Rehberim"
